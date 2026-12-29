@@ -1,4 +1,4 @@
-# ssldays
+# ssldays: check SSL certificate expiry from the command line
 
 Shows how many days the SSL certificate of a site has left.
 
